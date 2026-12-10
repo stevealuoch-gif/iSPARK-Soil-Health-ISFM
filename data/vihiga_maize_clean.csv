@@ -1,0 +1,401 @@
+"trial_id","plot_id","county","sub_county","ward","location","longitude","latitude","planting_date","yield_kg_ha","manure_type","manure_kg_ha","N_fertilizer","P_fertilizer","soil_texture","manure_t_ha"
+"uuid:a11e6863-4542-4eba-aa74-6c50eeaddadf-s2",2,"Vihiga","Sabatia","Izava North","Bukulunya",34.742,0.107,"2018-08-21",2372.12750185322,"compost",1200,45,NA,"loam",1.2
+"uuid:80144944-900e-4a5a-92e9-bc717da0d115-s1",3,"Vihiga","Sabatia","Izava","Bukulunya",34.742,0.107,"2018-08-21",667.160859896219,"farmyard manure",1200,9,10,"loam",1.2
+"uuid:c4737672-bd08-487d-a188-2b0cb567c861-s2",1,"Vihiga","Sabatia","Izava North","Bukulunya",34.742,0.107,"2018-08-21",1779.09562638992,"compost",200,NA,NA,"loam",0.2
+"uuid:fc416e59-7929-46a6-822c-606b8009ccec-s1",2,"Vihiga","Sabatia","Izava North","Bukulunya",34.742,0.107,"2018-08-21",222.38695329874,"farmyard manure",400,9,NA,"loam",0.4
+"uuid:09232d8f-11e6-4f62-ade2-7b5052a3efc9-s1",2,"Vihiga","Sabatia","Bukulunya","Bukulunya",34.742,0.107,"2018-08-21",3558.19125277984,"farmyard manure",280,5.5,NA,"loam",0.28
+"uuid:80144944-900e-4a5a-92e9-bc717da0d115-s2",2,"Vihiga","Sabatia","Izava","Bukulunya",34.742,0.107,"2018-08-21",7116.38250555967,"farmyard manure",100,1.8,2,"loam",0.1
+"uuid:c4737672-bd08-487d-a188-2b0cb567c861-s1",1,"Vihiga","Sabatia","Izava North","Bukulunya",34.742,0.107,"2018-08-21",3558.19125277984,"compost",200,NA,NA,"loam",0.2
+"uuid:80144944-900e-4a5a-92e9-bc717da0d115-s1",2,"Vihiga","Sabatia","Izava","Bukulunya",34.742,0.107,"2018-08-21",7116.38250555967,"farmyard manure",100,1.8,2,"loam",0.1
+"uuid:a11e6863-4542-4eba-aa74-6c50eeaddadf-s1",2,"Vihiga","Sabatia","Izava North","Bukulunya",34.742,0.107,"2018-08-21",790.709167284408,"compost",1200,45,NA,"loam",1.2
+"uuid:76241867-90a9-41a0-b226-32ced0f8346d-s1",2,"Vihiga","Sabatia","Izava North","Bukulunya",34.742,0.107,"2018-08-21",2470.96604957641,"farmyard manure",480,22.5,NA,"loam",0.48
+"uuid:76241867-90a9-41a0-b226-32ced0f8346d-s2",2,"Vihiga","Sabatia","Izava North","Bukulunya",34.742,0.107,"2018-08-21",4941.93209915281,"farmyard manure",480,22.5,NA,"loam",0.48
+"uuid:fc416e59-7929-46a6-822c-606b8009ccec-s2",2,"Vihiga","Sabatia","Izava North","Bukulunya",34.742,0.107,"2018-08-21",667.160859896219,"farmyard manure",400,9,NA,"loam",0.4
+"uuid:358eb1d1-6cae-49ff-90f2-6636b0953ed0-s1",2,"Vihiga","Sabatia","Izava North","Bukulunya",34.742,0.107,"2018-08-21",3558.19125277984,"compost",400,1.8,2,"loam",0.4
+"uuid:4f485006-573f-4462-93dd-38bae4e9644a-s2",1,"Vihiga","Sabatia","Izava","Bukulunya",34.742,0.107,"2018-08-21",17790.9562638992,"farmyard manure",800,NA,NA,"loam",0.8
+"uuid:80144944-900e-4a5a-92e9-bc717da0d115-s2",3,"Vihiga","Sabatia","Izava","Bukulunya",34.742,0.107,"2018-08-21",667.160859896219,"farmyard manure",1200,9,10,"loam",1.2
+"uuid:09232d8f-11e6-4f62-ade2-7b5052a3efc9-s2",2,"Vihiga","Sabatia","Bukulunya","Bukulunya",34.742,0.107,"2018-08-21",1779.09562638992,"farmyard manure",280,5.5,NA,"loam",0.28
+"uuid:4f485006-573f-4462-93dd-38bae4e9644a-s1",1,"Vihiga","Sabatia","Izava","Bukulunya",34.742,0.107,"2018-08-21",8895.47813194959,"farmyard manure",800,NA,NA,"loam",0.8
+"uuid:358eb1d1-6cae-49ff-90f2-6636b0953ed0-s2",2,"Vihiga","Sabatia","Izava North","Bukulunya",34.742,0.107,"2018-08-21",1779.09562638992,"compost",400,1.8,2,"loam",0.4
+"uuid:0cbdfae7-76eb-443b-a7db-13e6b675f7c1-s1",1,"Vihiga","Sabatia","Izava","Bukulunya",34.742,0.107,"2018-08-21",7116.38250555967,"farmyard manure",600,1.1,NA,"loam",0.6
+"uuid:0cbdfae7-76eb-443b-a7db-13e6b675f7c1-s2",1,"Vihiga","Sabatia","Izava","Bukulunya",34.742,0.107,"2018-08-21",17790.9562638992,"farmyard manure",600,1.1,NA,"loam",0.6
+"uuid:0ec05cb6-1be7-4b91-b970-a75de3ff078e-s1",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",593.031875463306,"farmyard manure",1200,15,NA,"loam",1.2
+"uuid:d69c261b-d32f-41de-9a71-9fab3cdc72f3-s2",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",1779.09562638992,"compost",1800,22,NA,"loam",1.8
+"uuid:0ec05cb6-1be7-4b91-b970-a75de3ff078e-s2",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",889.547813194959,"farmyard manure",1200,15,NA,"loam",1.2
+"uuid:f509478a-8345-438d-be43-30809db75e4e-s1",3,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",0,"farmyard manure",800,22.5,NA,"loam",0.8
+"uuid:652ad598-3b88-4a45-9091-34b5246fa2f0-s1",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",62256.63878562,"compost",120,9,NA,"loam",0.12
+"uuid:4e10c15d-2056-4245-b343-fc2dd33f7c2a-s1",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",17790.9562638992,"farmyard manure",400,9,NA,"loam",0.4
+"uuid:b57378bd-334b-4e39-ae88-ba2e0f07f775-s1",1,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",1581.41833456882,"farmyard manure",50,NA,NA,"loam",0.05
+"uuid:55f6a920-8f2e-431b-94b9-69ff2a8a305f-s1",1,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",1054.27888971254,"none",NA,11,NA,"loam",NA
+"uuid:f509478a-8345-438d-be43-30809db75e4e-s2",3,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",5337.28687916976,"farmyard manure",800,22.5,NA,"loam",0.8
+"uuid:55f6a920-8f2e-431b-94b9-69ff2a8a305f-s2",1,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",527.139444856272,"none",NA,11,NA,"loam",NA
+"uuid:418021ee-939e-4222-be98-fc6827d23555-s1",1,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",0,"farmyard manure",1200,4.4,NA,"sand",1.2
+"uuid:652ad598-3b88-4a45-9091-34b5246fa2f0-s2",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",168092.935254341,"compost",120,9,NA,"loam",0.12
+"uuid:a335ca09-16cc-4558-b451-2479139b6ad3-s2",1,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",1906.173928508,"farmyard manure",400,9,10,"loam",0.4
+"uuid:b57378bd-334b-4e39-ae88-ba2e0f07f775-s2",1,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",1581.41833456882,"farmyard manure",50,NA,NA,"loam",0.05
+"uuid:a335ca09-16cc-4558-b451-2479139b6ad3-s1",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",1779.09562638992,"farmyard manure",NA,4.5,5,"loam",NA
+"uuid:418021ee-939e-4222-be98-fc6827d23555-s1",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",1976.77291821102,"farmyard manure",2400,11,NA,"loam",2.4
+"uuid:a335ca09-16cc-4558-b451-2479139b6ad3-s2",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",1779.09562638992,"farmyard manure",NA,4.5,5,"loam",NA
+"uuid:4e10c15d-2056-4245-b343-fc2dd33f7c2a-s2",1,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",17790.9562638992,"farmyard manure",1600,9,NA,"sand",1.6
+"uuid:a335ca09-16cc-4558-b451-2479139b6ad3-s1",1,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",2223.8695329874,"farmyard manure",400,9,10,"loam",0.4
+"uuid:f509478a-8345-438d-be43-30809db75e4e-s1",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",1556.70867309118,"farmyard manure",800,15,NA,"loam",0.8
+"uuid:d69c261b-d32f-41de-9a71-9fab3cdc72f3-s1",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",3113.41734618236,"compost",1800,22,NA,"loam",1.8
+"uuid:a9aa0e9a-e0f8-4de8-b90a-ac1c1fc0623c-s2",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",6149.96005593135,"compost",1200,NA,NA,"loam",1.2
+"uuid:a9aa0e9a-e0f8-4de8-b90a-ac1c1fc0623c-s1",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",390.473656339766,"compost",1200,NA,NA,"loam",1.2
+"uuid:418021ee-939e-4222-be98-fc6827d23555-s2",1,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",3558.19125277984,"farmyard manure",1200,4.4,NA,"sand",1.2
+"uuid:f509478a-8345-438d-be43-30809db75e4e-s2",4,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",3113.41734618236,"farmyard manure",400,22.5,NA,"loam",0.4
+"uuid:06a3918f-f873-4dbc-b850-33b4dfc81ad6-s1",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",1581.41833456882,"farmyard manure",200,5.5,NA,"loam",0.2
+"uuid:06a3918f-f873-4dbc-b850-33b4dfc81ad6-s2",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",2767.48208549543,"farmyard manure",200,5.5,NA,"loam",0.2
+"uuid:4e10c15d-2056-4245-b343-fc2dd33f7c2a-s2",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",14232.7650111193,"farmyard manure",400,9,NA,"loam",0.4
+"uuid:f509478a-8345-438d-be43-30809db75e4e-s2",1,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",8895.47813194959,"farmyard manure",400,15,NA,"loam",0.4
+"uuid:418021ee-939e-4222-be98-fc6827d23555-s2",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",1976.77291821102,"farmyard manure",2400,11,NA,"loam",2.4
+"uuid:e5631306-3385-4b3d-aaf5-47225d4cadad-s1",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",1098.20721029852,"compost",4000,50,NA,"loam",4
+"uuid:f509478a-8345-438d-be43-30809db75e4e-s2",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",3113.41734618236,"farmyard manure",800,15,NA,"loam",0.8
+"uuid:f509478a-8345-438d-be43-30809db75e4e-s1",1,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",6226.83469236471,"farmyard manure",400,15,NA,"loam",0.4
+"uuid:4e10c15d-2056-4245-b343-fc2dd33f7c2a-s1",1,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",17790.9562638992,"farmyard manure",1600,9,NA,"sand",1.6
+"uuid:f509478a-8345-438d-be43-30809db75e4e-s1",4,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",0,"farmyard manure",400,22.5,NA,"loam",0.4
+"uuid:e5631306-3385-4b3d-aaf5-47225d4cadad-s2",2,"Vihiga","Vihiga","South Maragoli","Chagenda",34.6777,0.0004058,"2018-08-22",2372.12750185322,"compost",4000,50,NA,"loam",4
+"uuid:8c8a789f-0d00-411e-8497-d73f0775ddfc-s1",2,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",3558.19125277984,"farmyard manure",NA,4.5,5,"loam",NA
+"uuid:9c999f05-b981-4b17-8eb0-cb7bd98e7390-s2",3,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",2668.64343958488,"farmyard manure",400,90,NA,"sand",0.4
+"uuid:8c8a789f-0d00-411e-8497-d73f0775ddfc-s1",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",4744.25500370645,"farmyard manure",800,NA,NA,"loam",0.8
+"uuid:ecf23b45-7443-418d-b608-5c3dfdd4b77f-s2",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",1779.09562638992,"farmyard manure",50,2.2,NA,"loam",0.05
+"uuid:8851d30a-dfc8-49ac-8662-28cca1dfb725-s1",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",889.547813194959,"compost",800,2.2,NA,"loam",0.8
+"uuid:9c999f05-b981-4b17-8eb0-cb7bd98e7390-s1",3,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",1334.32171979244,"farmyard manure",400,90,NA,"sand",0.4
+"uuid:8851d30a-dfc8-49ac-8662-28cca1dfb725-s2",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",889.547813194959,"compost",800,2.2,NA,"loam",0.8
+"uuid:ecf23b45-7443-418d-b608-5c3dfdd4b77f-s1",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",790.709167284408,"farmyard manure",50,2.2,NA,"loam",0.05
+"uuid:153dfb9a-dbda-46dc-b98c-dca6c1508da9-s2",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",889.547813194959,"farmyard manure",NA,1.8,2,"loam",NA
+"uuid:dfe6d9ea-03c2-48d9-9a2e-7ff2f8acc595-s2",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",1779.09562638992,"farmyard manure",400,4.5,5,"loam",0.4
+"uuid:dfe6d9ea-03c2-48d9-9a2e-7ff2f8acc595-s1",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",2372.12750185322,"farmyard manure",400,4.5,5,"loam",0.4
+"uuid:9c999f05-b981-4b17-8eb0-cb7bd98e7390-s2",2,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",10674.5737583395,"farmyard manure",400,90,NA,"sand",0.4
+"uuid:44fcf377-8c49-4637-af29-85ad4296639c-s1",2,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",18977.0200148258,"farmyard manure",400,6.5,NA,"loam",0.4
+"uuid:44fcf377-8c49-4637-af29-85ad4296639c-s1",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",18977.0200148258,"farmyard manure",400,6.5,NA,"loam",0.4
+"uuid:909ad8fb-1b25-45c4-8fbf-3e29eae67ed8-s2",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",790.709167284408,"farmyard manure",800,NA,NA,"loam",0.8
+"uuid:bae040c2-12e6-4942-b3b1-d5916ff6c422-s1",2,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",889.547813194959,"farmyard manure",800,8.8,NA,"loam",0.8
+"uuid:8c8a789f-0d00-411e-8497-d73f0775ddfc-s2",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",4744.25500370645,"farmyard manure",800,NA,NA,"loam",0.8
+"uuid:2f9e8460-b507-4205-8116-0b3209b98e4d-s2",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",658.924280934373,"farmyard manure",400,4.6,NA,"clay",0.4
+"uuid:19718eef-4bc9-438a-b2ee-7c3c64e9250b-s2",2,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",555.96738324685,"farmyard manure",2000,150,NA,"loam",2
+"uuid:2f9e8460-b507-4205-8116-0b3209b98e4d-s1",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",922.493978226541,"farmyard manure",400,4.6,NA,"clay",0.4
+"uuid:19718eef-4bc9-438a-b2ee-7c3c64e9250b-s1",2,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",833.951074870274,"farmyard manure",2000,150,NA,"loam",2
+"uuid:909ad8fb-1b25-45c4-8fbf-3e29eae67ed8-s1",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",790.709167284408,"farmyard manure",800,NA,NA,"loam",0.8
+"uuid:8c8a789f-0d00-411e-8497-d73f0775ddfc-s2",2,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",1779.09562638992,"farmyard manure",NA,4.5,5,"loam",NA
+"uuid:9c999f05-b981-4b17-8eb0-cb7bd98e7390-s1",2,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",5337.28687916976,"farmyard manure",400,90,NA,"sand",0.4
+"uuid:153dfb9a-dbda-46dc-b98c-dca6c1508da9-s2",2,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",889.547813194959,"farmyard manure",800,NA,NA,"loam",0.8
+"uuid:491fcce8-7814-4e6c-b355-a52042bb0168-s2",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",329.46215303517,"farmyard manure",600,4.4,NA,"loam",0.6
+"uuid:491fcce8-7814-4e6c-b355-a52042bb0168-s1",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",219.641426978124,"farmyard manure",600,4.4,NA,"loam",0.6
+"uuid:44fcf377-8c49-4637-af29-85ad4296639c-s2",2,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",18977.0200148258,"farmyard manure",400,6.5,NA,"loam",0.4
+"uuid:44fcf377-8c49-4637-af29-85ad4296639c-s2",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",18977.0200148258,"farmyard manure",400,6.5,NA,"loam",0.4
+"uuid:bae040c2-12e6-4942-b3b1-d5916ff6c422-s2",2,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",1779.09562638992,"farmyard manure",800,8.8,NA,"loam",0.8
+"uuid:153dfb9a-dbda-46dc-b98c-dca6c1508da9-s1",1,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",1779.09562638992,"farmyard manure",NA,1.8,2,"loam",NA
+"uuid:153dfb9a-dbda-46dc-b98c-dca6c1508da9-s1",2,"Vihiga","Hamisi","Banja","Chepkwekwen",35.452,1.0301,"2018-08-25",1779.09562638992,"farmyard manure",800,NA,NA,"loam",0.8
+"uuid:11fe41de-eda7-412a-9ae7-3b25f0571876-s1",2,"Vihiga","Launda","Luanda township","Ebusiralo",34.608,0.0303,"2018-08-24",21349.147516679,"compost",400,3.3,NA,"loam",0.4
+"uuid:11fe41de-eda7-412a-9ae7-3b25f0571876-s2",2,"Vihiga","Launda","Luanda township","Ebusiralo",34.608,0.0303,"2018-08-24",28465.5300222387,"compost",400,3.3,NA,"loam",0.4
+"uuid:fbba29f4-0a05-45d6-9470-04d5debaaebc-s2",2,"Vihiga","Launda","Wekhomo","Ebusundi",34.635,0.0288,"2018-08-24",2668.64343958488,"farmyard manure",NA,22,NA,"loam",NA
+"uuid:afe1a61e-a5a9-4d7e-aca9-8e7ac9cf8e3e-s2",3,"Vihiga","Launda","Wekhomo","Ebusundi",34.635,0.0288,"2018-08-24",1037.80578206079,"farmyard manure",1200,1.8,2,"loam",1.2
+"uuid:a0291eac-efb5-4665-b294-267ed7b94d17-s1",1,"Vihiga","Launda","Wekhomo","Ebusundi",34.635,0.0288,"2018-08-24",2965.15937731653,"farmyard manure",1200,4.5,5,"loam",1.2
+"uuid:afe1a61e-a5a9-4d7e-aca9-8e7ac9cf8e3e-s1",3,"Vihiga","Launda","Wekhomo","Ebusundi",34.635,0.0288,"2018-08-24",1186.06375092661,"farmyard manure",1200,1.8,2,"loam",1.2
+"uuid:730eea66-dab5-44f0-ac44-7a1b2655c86e-s2",2,"Vihiga","Launda","Ebusakami","Ebusundi",34.635,0.0288,"2018-08-24",7116.38250555967,"compost",800,2.75,NA,"loam",0.8
+"uuid:f82449ea-d9f8-4207-b298-92b9ce26dbd3-s2",2,"Vihiga","Launda","Wekhomo","Ebusundi",34.635,0.0288,"2018-08-24",7116.38250555967,"compost",600,2.2,NA,"loam",0.6
+"uuid:a0291eac-efb5-4665-b294-267ed7b94d17-s2",1,"Vihiga","Launda","Wekhomo","Ebusundi",34.635,0.0288,"2018-08-24",2668.64343958488,"farmyard manure",1200,4.5,5,"loam",1.2
+"uuid:730eea66-dab5-44f0-ac44-7a1b2655c86e-s1",2,"Vihiga","Launda","Ebusakami","Ebusundi",34.635,0.0288,"2018-08-24",10674.5737583395,"compost",800,2.75,NA,"loam",0.8
+"uuid:fbba29f4-0a05-45d6-9470-04d5debaaebc-s1",2,"Vihiga","Launda","Wekhomo","Ebusundi",34.635,0.0288,"2018-08-24",1334.32171979244,"farmyard manure",NA,22,NA,"loam",NA
+"uuid:f82449ea-d9f8-4207-b298-92b9ce26dbd3-s1",2,"Vihiga","Launda","Wekhomo","Ebusundi",34.635,0.0288,"2018-08-24",10674.5737583395,"compost",600,2.2,NA,"loam",0.6
+"uuid:ae787e5f-e8d0-4daa-a7b1-9668661caa62-s1",1,"Vihiga","Launda","Ebusakami","Eluanga",36.579,-1.8836,"2018-08-24",2668.64343958488,"farmyard manure",600,1.8,2,"loam",0.6
+"uuid:ae787e5f-e8d0-4daa-a7b1-9668661caa62-s2",1,"Vihiga","Launda","Ebusakami","Eluanga",36.579,-1.8836,"2018-08-24",2223.8695329874,"farmyard manure",600,1.8,2,"loam",0.6
+"uuid:745f25d7-e392-4c92-95ff-7c291d95bda0-s2",2,"Vihiga","Launda","Ebusakami","Emmunywa",34.695,0.0404,"2018-08-24",33358.0424977374,"farmyard manure",200,11,NA,"loam",0.2
+"uuid:effc26b3-e1ba-4c36-99cd-678507c6fe6c-s1",1,"Vihiga","Launda","Ebusakami","Emmunywa",34.695,0.0404,"2018-08-24",23721.2750185323,"farmyard manure",4000,5.4,6,"sand",4
+"uuid:745f25d7-e392-4c92-95ff-7c291d95bda0-s1",2,"Vihiga","Launda","Ebusakami","Emmunywa",34.695,0.0404,"2018-08-24",27798.3687481145,"farmyard manure",200,11,NA,"loam",0.2
+"uuid:effc26b3-e1ba-4c36-99cd-678507c6fe6c-s2",1,"Vihiga","Launda","Ebusakami","Emmunywa",34.695,0.0404,"2018-08-24",19767.7291821102,"farmyard manure",4000,5.4,6,"sand",4
+"uuid:9766dce4-37c6-4396-9491-9e9c1a18fb28-s1",1,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",3953.54583642204,"compost",1000,2.75,NA,"loam",1
+"uuid:6ac61973-b4ce-47a2-b30a-ccfe470d5432-s1",2,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",3294.62132926396,"farmyard manure",160,1.1,NA,"loam",0.16
+"uuid:8946491f-9b12-497e-a960-105db7fe11e4-s2",2,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",1556.70867309118,"farmyard manure",1500,75,NA,"loam",1.5
+"uuid:6ac61973-b4ce-47a2-b30a-ccfe470d5432-s2",2,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",2965.15937731653,"farmyard manure",160,1.1,NA,"loam",0.16
+"uuid:6ac61973-b4ce-47a2-b30a-ccfe470d5432-s1",1,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",549.103605149262,"farmyard manure",240,2.2,NA,"loam",0.24
+"uuid:6ac61973-b4ce-47a2-b30a-ccfe470d5432-s2",1,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",988.38645910551,"farmyard manure",240,2.2,NA,"loam",0.24
+"uuid:9766dce4-37c6-4396-9491-9e9c1a18fb28-s2",1,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",2965.15937731653,"compost",1000,2.75,NA,"loam",1
+"uuid:12fd1b25-99e6-4396-a68d-07b3e7e1e2e1-s2",2,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",21349.147516679,"compost",800,11,NA,"sand",0.8
+"uuid:ee3ffe16-5ea1-42be-9374-c412ea28e5a3-s2",2,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",14232.7650111193,"farmyard manure",1000,16.5,NA,"loam",1
+"uuid:bc4f4821-d8dd-471e-aae9-0e3af8a55c12-s1",1,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",3558.19125277984,"farmyard manure",300,1.8,2,"loam",0.3
+"uuid:ee3ffe16-5ea1-42be-9374-c412ea28e5a3-s1",2,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",10674.5737583395,"farmyard manure",1000,16.5,NA,"loam",1
+"uuid:12fd1b25-99e6-4396-a68d-07b3e7e1e2e1-s1",2,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",28465.5300222387,"compost",800,11,NA,"sand",0.8
+"uuid:12fd1b25-99e6-4396-a68d-07b3e7e1e2e1-s1",1,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",35581.9125277984,"compost",800,5.5,NA,"clay",0.8
+"uuid:11da8385-9f01-47b6-9890-3b1847721701-s2",1,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",1581.41833456882,"none",NA,NA,NA,"loam",NA
+"uuid:11da8385-9f01-47b6-9890-3b1847721701-s1",1,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",0,"none",NA,NA,NA,"loam",NA
+"uuid:12fd1b25-99e6-4396-a68d-07b3e7e1e2e1-s2",1,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",0,"compost",800,5.5,NA,"clay",0.8
+"uuid:8946491f-9b12-497e-a960-105db7fe11e4-s1",2,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",2223.8695329874,"farmyard manure",1500,75,NA,"loam",1.5
+"uuid:39ae7f21-266d-499b-81b8-787dfa82d267-s2",2,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",17790.9562638992,"compost",600,11,NA,"loam",0.6
+"uuid:bc4f4821-d8dd-471e-aae9-0e3af8a55c12-s2",1,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",12453.6693847294,"farmyard manure",300,1.8,2,"loam",0.3
+"uuid:39ae7f21-266d-499b-81b8-787dfa82d267-s1",2,"Vihiga","Launda","Ebusakami","Emmutsa",34.611,0.0196,"2018-08-24",17790.9562638992,"compost",600,11,NA,"loam",0.6
+"uuid:d4cfea38-f242-4042-8b26-81999e727fc5-s1",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",142327.650111193,"compost",480,9,10,"loam",0.48
+"uuid:e13f78e0-6bef-4ed7-b0f9-85abd4ef6b20-s1",1,"Vihiga","Emuhaya","Bunyore North","Emusutswi",34.6703,0.1168,"2018-08-23",4744.25500370645,"farmyard manure",360,1.8,2,"loam",0.36
+"uuid:7161148e-3df7-4e58-a930-000fb8ae3fd4-s2",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",5337.28687916976,"compost",2000,11,NA,"loam",2
+"uuid:a26be4cd-297e-4c53-ad18-050b4b95ae2e-s1",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",6226.83469236471,"compost",480,4.4,NA,"loam",0.48
+"uuid:d786ac7e-1858-4a74-a9d8-d46a0a6f117d-s1",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",7116.38250555967,"farmyard manure",NA,NA,NA,"loam",NA
+"uuid:3e877a32-b352-420d-a350-276ac1bc4dfb-s2",2,"Vihiga","Emuhaya","Emusutwi","Emusutswi",34.6703,0.1168,"2018-08-23",7116.38250555967,"compost",200,27.5,NA,"loam",0.2
+"uuid:ab1e41ff-a94e-4edd-902b-1e75fb2c55d3-s1",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",296.515937731653,"farmyard manure",600,NA,NA,"loam",0.6
+"uuid:d786ac7e-1858-4a74-a9d8-d46a0a6f117d-s2",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",1779.09562638992,"farmyard manure",400,1.8,2,"loam",0.4
+"uuid:5db4ef4e-d769-48e8-9f99-f7711b7ef562-s2",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",593.031875463306,"compost",400,1.8,2,"loam",0.4
+"uuid:3e877a32-b352-420d-a350-276ac1bc4dfb-s2",3,"Vihiga","Emuhaya","Emusutwi","Emusutswi",34.6703,0.1168,"2018-08-23",3558.19125277984,"compost",NA,32.5,NA,"sand",NA
+"uuid:3e877a32-b352-420d-a350-276ac1bc4dfb-s1",2,"Vihiga","Emuhaya","Emusutwi","Emusutswi",34.6703,0.1168,"2018-08-23",21349.147516679,"compost",200,27.5,NA,"loam",0.2
+"uuid:55a7f5e3-a888-450d-b9d0-455e66b27bca-s2",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",2668.64343958488,"compost",2800,15.4,NA,"loam",2.8
+"uuid:70489c18-77b7-4746-b6ad-dcda6619e481-s2",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",1779.09562638992,"compost",800,6.6,NA,"loam",0.8
+"uuid:e13f78e0-6bef-4ed7-b0f9-85abd4ef6b20-s2",1,"Vihiga","Emuhaya","Bunyore North","Emusutswi",34.6703,0.1168,"2018-08-23",3558.19125277984,"farmyard manure",360,1.8,2,"loam",0.36
+"uuid:d4cfea38-f242-4042-8b26-81999e727fc5-s2",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",158141.833456882,"compost",480,9,10,"loam",0.48
+"uuid:3e877a32-b352-420d-a350-276ac1bc4dfb-s1",3,"Vihiga","Emuhaya","Emusutwi","Emusutswi",34.6703,0.1168,"2018-08-23",8895.47813194959,"compost",NA,32.5,NA,"sand",NA
+"uuid:d786ac7e-1858-4a74-a9d8-d46a0a6f117d-s1",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",3558.19125277984,"farmyard manure",400,1.8,2,"loam",0.4
+"uuid:5db4ef4e-d769-48e8-9f99-f7711b7ef562-s1",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",790.709167284408,"compost",400,1.8,2,"loam",0.4
+"uuid:a686461b-8ead-417a-901f-4d3f11aa60e8-s1",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",1779.09562638992,"compost",200,1.8,2,"loam",0.2
+"uuid:cc18be41-26cf-4b5d-8183-eb401a6ebbac-s2",2,"Vihiga","Emuhaya","North East Bunyore","Emusutswi",34.6703,0.1168,"2018-08-23",12453.6693847294,"farmyard manure",1000,5.1,NA,"loam",1
+"uuid:b2d9633e-2638-431b-902d-77328d444f55-s1",1,"Vihiga","Emuhaya","North East Bunyore","Emusutswi",34.6703,0.1168,"2018-08-23",3113.41734618236,"farmyard manure",250,5.5,NA,"loam",0.25
+"uuid:b2d9633e-2638-431b-902d-77328d444f55-s2",1,"Vihiga","Emuhaya","North East Bunyore","Emusutswi",34.6703,0.1168,"2018-08-23",1334.32171979244,"farmyard manure",250,5.5,NA,"loam",0.25
+"uuid:a26be4cd-297e-4c53-ad18-050b4b95ae2e-s2",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",7116.38250555967,"compost",480,4.4,NA,"loam",0.48
+"uuid:d4954edc-4a84-4315-b7da-f1510b11d5ea-s2",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",395.354583642204,"farmyard manure",280,0.9,1,"loam",0.28
+"uuid:a26be4cd-297e-4c53-ad18-050b4b95ae2e-s1",3,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",6226.83469236471,"compost",480,4.4,NA,"loam",0.48
+"uuid:d786ac7e-1858-4a74-a9d8-d46a0a6f117d-s2",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",7116.38250555967,"farmyard manure",NA,NA,NA,"loam",NA
+"uuid:70de067b-f430-4d5d-902f-c31051e6ee0a-s2",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",1334.32171979244,"compost",400,4.4,NA,"loam",0.4
+"uuid:ed6d6d1e-43b9-4b9b-8236-910e74cd3bf9-s2",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",889.547813194959,"farmyard manure",2000,11,NA,"loam",2
+"uuid:d4954edc-4a84-4315-b7da-f1510b11d5ea-s1",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",790.709167284408,"farmyard manure",280,0.9,1,"loam",0.28
+"uuid:70489c18-77b7-4746-b6ad-dcda6619e481-s1",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",4447.7390659748,"compost",800,6.6,NA,"loam",0.8
+"uuid:a26be4cd-297e-4c53-ad18-050b4b95ae2e-s2",3,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",7116.38250555967,"compost",480,4.4,NA,"loam",0.48
+"uuid:ed6d6d1e-43b9-4b9b-8236-910e74cd3bf9-s1",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",1111.9347664937,"farmyard manure",2000,11,NA,"loam",2
+"uuid:47da5ddc-4808-4ea4-b994-67d457a0d858-s1",2,"Vihiga","Emuhaya","North East Bunyore","Emusutswi",34.6703,0.1168,"2018-08-23",11860.6375092661,"farmyard manure",4800,5.5,NA,"loam",4.8
+"uuid:ab1e41ff-a94e-4edd-902b-1e75fb2c55d3-s2",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",593.031875463306,"farmyard manure",600,NA,NA,"loam",0.6
+"uuid:b57cfc89-2f82-4316-8775-6aee09da60a7-s1",1,"Vihiga","Emuhaya","North East Bunyore","Emusutswi",34.6703,0.1168,"2018-08-23",13343.2171979244,"farmyard manure",600,0.9,1,"loam",0.6
+"uuid:47da5ddc-4808-4ea4-b994-67d457a0d858-s2",2,"Vihiga","Emuhaya","North East Bunyore","Emusutswi",34.6703,0.1168,"2018-08-23",9883.8645910551,"farmyard manure",4800,5.5,NA,"loam",4.8
+"uuid:4895bd7c-8beb-457b-9a9d-c6c5f734b5b6-s2",3,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",31628.3666913763,"compost",200,11,NA,"loam",0.2
+"uuid:a686461b-8ead-417a-901f-4d3f11aa60e8-s2",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",1779.09562638992,"compost",200,1.8,2,"loam",0.2
+"uuid:47da5ddc-4808-4ea4-b994-67d457a0d858-s1",1,"Vihiga","Emuhaya","North East Bunyore","Emusutswi",34.6703,0.1168,"2018-08-23",22238.695329874,"farmyard manure",3600,5.5,NA,"loam",3.6
+"uuid:47da5ddc-4808-4ea4-b994-67d457a0d858-s2",1,"Vihiga","Emuhaya","North East Bunyore","Emusutswi",34.6703,0.1168,"2018-08-23",26686.4343958488,"farmyard manure",3600,5.5,NA,"loam",3.6
+"uuid:b57cfc89-2f82-4316-8775-6aee09da60a7-s2",1,"Vihiga","Emuhaya","North East Bunyore","Emusutswi",34.6703,0.1168,"2018-08-23",8895.47813194959,"farmyard manure",600,0.9,1,"loam",0.6
+"uuid:70de067b-f430-4d5d-902f-c31051e6ee0a-s1",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",1779.09562638992,"compost",400,4.4,NA,"loam",0.4
+"uuid:7161148e-3df7-4e58-a930-000fb8ae3fd4-s1",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",6226.83469236471,"compost",2000,11,NA,"loam",2
+"uuid:0c9beea6-49a7-48b3-943f-20acc36242c3-s2",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",10674.5737583395,"compost",800,NA,NA,"loam",0.8
+"uuid:94508cb8-c9b6-4d87-b4f2-bc153f9dc118-s2",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",342.133797508185,"compost",2000,9,10,"loam",2
+"uuid:d854797d-302e-4735-8810-8005d0308e2c-s1",3,"Vihiga","Emuhaya","North West Maragoli","Emusutswi",34.6703,0.1168,"2018-08-23",98.838645910551,"farmyard manure",600,60,NA,"loam",0.6
+"uuid:0c9beea6-49a7-48b3-943f-20acc36242c3-s1",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",3558.19125277984,"compost",800,NA,NA,"loam",0.8
+"uuid:4895bd7c-8beb-457b-9a9d-c6c5f734b5b6-s1",3,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",23721.2750185323,"compost",200,11,NA,"loam",0.2
+"uuid:55a7f5e3-a888-450d-b9d0-455e66b27bca-s1",2,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",6226.83469236471,"compost",2800,15.4,NA,"loam",2.8
+"uuid:d854797d-302e-4735-8810-8005d0308e2c-s2",3,"Vihiga","Emuhaya","North West Maragoli","Emusutswi",34.6703,0.1168,"2018-08-23",247.096614776378,"farmyard manure",600,60,NA,"loam",0.6
+"uuid:4f513bfe-bcf3-4197-96df-5d8783ebac15-s1",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",555.96738324685,"farmyard manure",320,0.9,1,"loam",0.32
+"uuid:94508cb8-c9b6-4d87-b4f2-bc153f9dc118-s1",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",3079.20417757367,"compost",2000,9,10,"loam",2
+"uuid:cc18be41-26cf-4b5d-8183-eb401a6ebbac-s1",2,"Vihiga","Emuhaya","North East Bunyore","Emusutswi",34.6703,0.1168,"2018-08-23",1779.09562638992,"farmyard manure",1000,5.1,NA,"loam",1
+"uuid:4f513bfe-bcf3-4197-96df-5d8783ebac15-s2",1,"Vihiga","Emuhaya","Ebusamia","Emusutswi",34.6703,0.1168,"2018-08-23",694.959229058562,"farmyard manure",320,0.9,1,"loam",0.32
+"uuid:a5b5d26f-145c-4310-8d3e-22bff69b9675-s2",2,"Vihiga","Hamisi","Gisambai","Galona",34.7615,0.0485,"2018-08-20",8895.47813194959,"compost",800,3.6,4,"loam",0.8
+"uuid:a5b5d26f-145c-4310-8d3e-22bff69b9675-s1",2,"Vihiga","Hamisi","Gisambai","Galona",34.7615,0.0485,"2018-08-20",7116.38250555967,"compost",800,3.6,4,"loam",0.8
+"uuid:281d7c62-7f75-46a6-a7a0-0eef1b99c2c4-s1",1,"Vihiga","Hamisi","Gisambai","Gamugeni",34.695,0.0404,"2018-08-20",2668.64343958488,"farmyard manure",150,NA,NA,"loam",0.15
+"uuid:281d7c62-7f75-46a6-a7a0-0eef1b99c2c4-s2",1,"Vihiga","Hamisi","Gisambai","Gamugeni",34.695,0.0404,"2018-08-20",1779.09562638992,"farmyard manure",150,NA,NA,"loam",0.15
+"uuid:743b75d9-55db-4092-8d16-7d317bbac2c5-s1",2,"Vihiga","Hamisi","Gamoi","Gisambayi",34.7494,0.05249,"2018-08-20",864.838138830229,"farmyard manure",400,9,NA,"loam",0.4
+"uuid:990ab4c4-c001-488a-b084-4498e24afc49-s2",2,"Vihiga","Hamisi","Gamoi","Gisambayi",34.7494,0.05249,"2018-08-20",5559.6737496229,"farmyard manure",200,6,NA,"sand",0.2
+"uuid:d63b8642-06bd-4071-9342-eddcf8b6f424-s2",4,"Vihiga","Hamisi","Gamoi","Gisambayi",34.7494,0.05249,"2018-08-20",4941.93222188702,"farmyard manure",NA,NA,NA,"sand",NA
+"uuid:d63b8642-06bd-4071-9342-eddcf8b6f424-s2",3,"Vihiga","Hamisi","Gamoi","Gisambayi",34.7494,0.05249,"2018-08-20",4941.93222188702,"farmyard manure",NA,NA,NA,"sand",NA
+"uuid:44d5fec5-714a-44c7-946a-7c6e3c4a62f5-s1",2,"Vihiga","Hamisi","Gamoi","Gisambayi",34.7494,0.05249,"2018-08-20",4941.93209915281,"farmyard manure",400,9,NA,"loam",0.4
+"uuid:d63b8642-06bd-4071-9342-eddcf8b6f424-s1",4,"Vihiga","Hamisi","Gamoi","Gisambayi",34.7494,0.05249,"2018-08-20",0,"farmyard manure",NA,NA,NA,"sand",NA
+"uuid:990ab4c4-c001-488a-b084-4498e24afc49-s1",2,"Vihiga","Hamisi","Gamoi","Gisambayi",34.7494,0.05249,"2018-08-20",5559.6737496229,"farmyard manure",200,6,NA,"sand",0.2
+"uuid:d63b8642-06bd-4071-9342-eddcf8b6f424-s1",2,"Vihiga","Hamisi","Gamoi","Gisambayi",34.7494,0.05249,"2018-08-20",0,"farmyard manure",200,3,NA,"sand",0.2
+"uuid:d63b8642-06bd-4071-9342-eddcf8b6f424-s2",2,"Vihiga","Hamisi","Gamoi","Gisambayi",34.7494,0.05249,"2018-08-20",4941.93222188702,"farmyard manure",200,3,NA,"sand",0.2
+"uuid:743b75d9-55db-4092-8d16-7d317bbac2c5-s2",2,"Vihiga","Hamisi","Gamoi","Gisambayi",34.7494,0.05249,"2018-08-20",11119.3474992458,"farmyard manure",400,9,NA,"loam",0.4
+"uuid:44d5fec5-714a-44c7-946a-7c6e3c4a62f5-s2",2,"Vihiga","Hamisi","Gamoi","Gisambayi",34.7494,0.05249,"2018-08-20",7412.89764600989,"farmyard manure",400,9,NA,"loam",0.4
+"uuid:d63b8642-06bd-4071-9342-eddcf8b6f424-s1",3,"Vihiga","Hamisi","Gamoi","Gisambayi",34.7494,0.05249,"2018-08-20",0,"farmyard manure",NA,NA,NA,"sand",NA
+"uuid:b889b041-5ffa-488e-88d6-134b52d1fdf3-s2",2,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",1779.09562638992,"farmyard manure",1000,2.2,NA,"loam",1
+"uuid:b889b041-5ffa-488e-88d6-134b52d1fdf3-s2",1,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",4594.7718184282,"farmyard manure",1000,2.2,NA,"loam",1
+"uuid:48c15019-3e59-4c14-863a-eedee585fb85-s1",1,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",5337.28687916976,"farmyard manure",400,NA,NA,"loam",0.4
+"uuid:48c15019-3e59-4c14-863a-eedee585fb85-s2",2,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",494.193229552755,"farmyard manure",160,NA,NA,"loam",0.16
+"uuid:48c15019-3e59-4c14-863a-eedee585fb85-s2",1,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",2223.8695329874,"farmyard manure",400,NA,NA,"loam",0.4
+"uuid:b889b041-5ffa-488e-88d6-134b52d1fdf3-s1",2,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",2668.64343958488,"farmyard manure",1000,2.2,NA,"loam",1
+"uuid:7f4bc052-289d-4877-a391-3581671edc24-s1",1,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",1334.32171979244,"farmyard manure",800,2.2,NA,"clay",0.8
+"uuid:7f4bc052-289d-4877-a391-3581671edc24-s2",1,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",1000.74128984433,"farmyard manure",800,2.2,NA,"clay",0.8
+"uuid:48c15019-3e59-4c14-863a-eedee585fb85-s1",2,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",988.38645910551,"farmyard manure",160,NA,NA,"loam",0.16
+"uuid:b889b041-5ffa-488e-88d6-134b52d1fdf3-s1",3,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",1111.9347664937,"farmyard manure",200,1.1,NA,"loam",0.2
+"uuid:b889b041-5ffa-488e-88d6-134b52d1fdf3-s2",3,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",1235.48307388189,"farmyard manure",200,1.1,NA,"loam",0.2
+"uuid:b889b041-5ffa-488e-88d6-134b52d1fdf3-s1",1,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",9189.54363685639,"farmyard manure",1000,2.2,NA,"loam",1
+"uuid:7f4bc052-289d-4877-a391-3581671edc24-s2",2,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",667.160859896219,"farmyard manure",1200,5.5,NA,"loam",1.2
+"uuid:7f4bc052-289d-4877-a391-3581671edc24-s1",2,"Vihiga","Vihiga","Inanga","Idereri",34.695,0.0404,"2018-08-22",889.547813194959,"farmyard manure",1200,5.5,NA,"loam",1.2
+"uuid:7ddf678d-a2e0-41b9-ace0-91935da5ccf2-s1",3,"Vihiga","Vihiga","Central Maragoli","Ikumba",34.73,0.0551,"2018-08-22",2668.64343958488,"none",160,9,NA,"loam",0.16
+"uuid:45f3aaec-7d7f-4795-bbe4-4a9bf244010c-s2",2,"Vihiga","Vihiga","Central Maragoli","Ikumba",34.73,0.0551,"2018-08-22",4269.8295033358,"compost",200,45,NA,"loam",0.2
+"uuid:45f3aaec-7d7f-4795-bbe4-4a9bf244010c-s1",2,"Vihiga","Vihiga","Central Maragoli","Ikumba",34.73,0.0551,"2018-08-22",7116.38250555968,"compost",200,45,NA,"loam",0.2
+"uuid:7ddf678d-a2e0-41b9-ace0-91935da5ccf2-s2",3,"Vihiga","Vihiga","Central Maragoli","Ikumba",34.73,0.0551,"2018-08-22",1334.32171979244,"none",160,9,NA,"loam",0.16
+"uuid:97ac63ad-900f-4f1d-b32f-3d40bca6851f-s2",1,"Vihiga","Vihiga","Central Maragoli","Imanda",37.8961,1.1865,"2018-08-22",4447.7390659748,"compost",400,4.5,5,"loam",0.4
+"uuid:4a30e70a-fb3c-4d7d-bad5-5db0fcd674c9-s1",1,"Vihiga","Vihiga","Central Maragoli","Imanda",37.8961,1.1865,"2018-08-22",0,"compost",200,5.2,NA,"loam",0.2
+"uuid:80978c34-1743-43c4-bffa-1cc234101139-s1",2,"Vihiga","Vihiga","Central Maragoli","Imanda",37.8961,1.1865,"2018-08-22",88954.7813194959,"compost",400,6.6,NA,"loam",0.4
+"uuid:97ac63ad-900f-4f1d-b32f-3d40bca6851f-s1",1,"Vihiga","Vihiga","Central Maragoli","Imanda",37.8961,1.1865,"2018-08-22",8895.47813194959,"compost",400,4.5,5,"loam",0.4
+"uuid:80978c34-1743-43c4-bffa-1cc234101139-s2",2,"Vihiga","Vihiga","Central Maragoli","Imanda",37.8961,1.1865,"2018-08-22",44477.390659748,"compost",400,6.6,NA,"loam",0.4
+"uuid:8019abf1-12a0-4029-abf9-f4ecc4dd5882-s2",1,"Vihiga","Vihiga","Central Maragoli","Imanda",37.8961,1.1865,"2018-08-22",1462.81195947616,"compost",480,4.4,NA,"loam",0.48
+"uuid:4a30e70a-fb3c-4d7d-bad5-5db0fcd674c9-s2",1,"Vihiga","Vihiga","Central Maragoli","Imanda",37.8961,1.1865,"2018-08-22",197.677291821102,"compost",200,5.2,NA,"loam",0.2
+"uuid:8019abf1-12a0-4029-abf9-f4ecc4dd5882-s1",1,"Vihiga","Vihiga","Central Maragoli","Imanda",37.8961,1.1865,"2018-08-22",1976.77291821102,"compost",480,4.4,NA,"loam",0.48
+"uuid:02199430-a15e-461d-b6a3-5e57c20b5cf6-s1",2,"Vihiga","Hamisi","Tambua","Ivola",34.7819,0.0415,"2018-08-25",0,"compost",NA,NA,NA,"clay",NA
+"uuid:02199430-a15e-461d-b6a3-5e57c20b5cf6-s1",3,"Vihiga","Hamisi","Tambua","Ivola",34.7819,0.0415,"2018-08-25",0,"compost",NA,NA,NA,"clay",NA
+"uuid:02199430-a15e-461d-b6a3-5e57c20b5cf6-s2",2,"Vihiga","Hamisi","Tambua","Ivola",34.7819,0.0415,"2018-08-25",5337.28687916976,"compost",NA,NA,NA,"clay",NA
+"uuid:ca100eb4-78a2-4cbd-bdf7-91b6ba2a1614-s2",1,"Vihiga","Hamisi","Tambua","Ivola",34.7819,0.0415,"2018-08-25",333.58042994811,"compost",400,5.5,NA,"sand",0.4
+"uuid:ca100eb4-78a2-4cbd-bdf7-91b6ba2a1614-s1",2,"Vihiga","Hamisi","Tambua","Ivola",34.7819,0.0415,"2018-08-25",3113.41734618236,"compost",800,5.5,NA,"sand",0.8
+"uuid:02199430-a15e-461d-b6a3-5e57c20b5cf6-s2",4,"Vihiga","Hamisi","Tambua","Ivola",34.7819,0.0415,"2018-08-25",5337.28687916976,"compost",NA,NA,NA,"loam",NA
+"uuid:ca100eb4-78a2-4cbd-bdf7-91b6ba2a1614-s2",2,"Vihiga","Hamisi","Tambua","Ivola",34.7819,0.0415,"2018-08-25",3113.41734618236,"compost",800,5.5,NA,"sand",0.8
+"uuid:b2b974b5-87b9-42b1-9545-62464f7e83b4-s1",1,"Vihiga","Hamisi","Tambua","Ivola",34.7819,0.0415,"2018-08-25",0,"compost",1600,13,NA,"sand",1.6
+"uuid:02199430-a15e-461d-b6a3-5e57c20b5cf6-s1",4,"Vihiga","Hamisi","Tambua","Ivola",34.7819,0.0415,"2018-08-25",0,"compost",NA,NA,NA,"loam",NA
+"uuid:02199430-a15e-461d-b6a3-5e57c20b5cf6-s2",3,"Vihiga","Hamisi","Tambua","Ivola",34.7819,0.0415,"2018-08-25",5337.28687916976,"compost",NA,NA,NA,"clay",NA
+"uuid:ca100eb4-78a2-4cbd-bdf7-91b6ba2a1614-s1",1,"Vihiga","Hamisi","Tambua","Ivola",34.7819,0.0415,"2018-08-25",0,"compost",400,5.5,NA,"sand",0.4
+"uuid:b2b974b5-87b9-42b1-9545-62464f7e83b4-s2",1,"Vihiga","Hamisi","Tambua","Ivola",34.7819,0.0415,"2018-08-25",166.790214974055,"compost",1600,13,NA,"sand",1.6
+"uuid:f1b67a54-65bf-4b3d-a0d4-b9253a8cb12c-s1",2,"Vihiga","Sabatia","Bukulunya","Izava north",34.7407,0.1021,"2018-08-21",11860.6375092661,"compost",3600,16,NA,"loam",3.6
+"uuid:f1b67a54-65bf-4b3d-a0d4-b9253a8cb12c-s2",2,"Vihiga","Sabatia","Bukulunya","Izava north",34.7407,0.1021,"2018-08-21",11860.6375092661,"compost",3600,16,NA,"loam",3.6
+"uuid:486325e7-1aa4-49ff-bbf2-5589b12d5753-s1",3,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",0,"farmyard manure",1600,7.5,NA,"loam",1.6
+"uuid:c4bdd6f8-a98e-41eb-8775-d452dbc3baf8-s2",3,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",27455.1776583343,"farmyard manure",80,NA,NA,"clay",0.08
+"uuid:63686b59-8c67-48a4-b584-968c3429f8bd-s1",1,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",27674.8208549543,"compost;farmyard manure",2400,27,NA,"loam",2.4
+"uuid:486325e7-1aa4-49ff-bbf2-5589b12d5753-s2",3,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",2779.83687481145,"farmyard manure",1600,7.5,NA,"loam",1.6
+"uuid:c4bdd6f8-a98e-41eb-8775-d452dbc3baf8-s1",3,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",27455.1776583343,"farmyard manure",80,NA,NA,"clay",0.08
+"uuid:9eee031f-807d-4362-a4bc-a52bef574295-s1",1,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",5930.31875463306,"farmyard manure",80,18,20,"loam",0.08
+"uuid:14d9f4dd-3613-4389-9b29-f84a992d5581-s1",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",0,"farmyard manure",800,9,NA,"sand",0.8
+"uuid:f7db67ac-152a-435a-8471-6a129f3f6ae4-s2",1,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",263.569722428136,"compost",50,4.5,5,"loam",0.05
+"uuid:37f23844-2525-4bb2-90e0-98946b8899ec-s1",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",988.38645910551,"farmyard manure",600,48,NA,"clay",0.6
+"uuid:a1b2371b-1e8d-4405-8aa0-05d99af33767-s2",2,"Vihiga","Hamisi","Shikomoli","Kamoi",35.252,1.0782,"2018-08-20",210.855784226501,"none",NA,1.04,NA,"loam",NA
+"uuid:c4bdd6f8-a98e-41eb-8775-d452dbc3baf8-s2",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",32946.2119834748,"farmyard manure",80,1.8,2,"clay",0.08
+"uuid:f7db67ac-152a-435a-8471-6a129f3f6ae4-s1",1,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",131.784861214068,"compost",50,4.5,5,"loam",0.05
+"uuid:14d9f4dd-3613-4389-9b29-f84a992d5581-s2",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",5559.6737496229,"farmyard manure",800,9,NA,"sand",0.8
+"uuid:a1b2371b-1e8d-4405-8aa0-05d99af33767-s1",2,"Vihiga","Hamisi","Shikomoli","Kamoi",35.252,1.0782,"2018-08-20",210.855784226501,"none",NA,1.04,NA,"loam",NA
+"uuid:16d7798c-df9f-4908-b71f-fd6ed4e16f59-s1",4,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",5337.28687916976,"compost",200,22,NA,"loam",0.2
+"uuid:c4bdd6f8-a98e-41eb-8775-d452dbc3baf8-s1",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",32946.2119834748,"farmyard manure",80,1.8,2,"clay",0.08
+"uuid:32c2ee87-aa9b-4008-9c8f-7008f750fbef-s1",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",790.709167284408,"compost",160,NA,NA,"loam",0.16
+"uuid:9eee031f-807d-4362-a4bc-a52bef574295-s2",1,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",3558.19125277984,"farmyard manure",80,18,20,"loam",0.08
+"uuid:a8133859-c4c6-4b6a-9677-5477b448687e-s1",3,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",7907.09167284408,"compost",200,1.8,2,"loam",0.2
+"uuid:9e81a41e-a7b5-482e-a827-930f11dcb887-s1",1,"Vihiga","Hamisi","Shikomoli","Kamoi",35.252,1.0782,"2018-08-20",790.709167284408,"none",250,NA,NA,"loam",0.25
+"uuid:a2836fd1-79f2-484f-b580-2a2cf9825285-s2",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",988.38645910551,"farmyard manure",400,1.8,2,"clay",0.4
+"uuid:37f23844-2525-4bb2-90e0-98946b8899ec-s2",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",988.38645910551,"farmyard manure",600,48,NA,"clay",0.6
+"uuid:32c2ee87-aa9b-4008-9c8f-7008f750fbef-s2",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",790.709167284408,"compost",160,NA,NA,"loam",0.16
+"uuid:a8133859-c4c6-4b6a-9677-5477b448687e-s1",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",7907.09167284408,"compost",200,1.8,2,"loam",0.2
+"uuid:a2836fd1-79f2-484f-b580-2a2cf9825285-s1",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",1383.74104274771,"farmyard manure",400,1.8,2,"clay",0.4
+"uuid:93631faf-3953-4646-a233-32276124660a-s2",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",2668.64343958488,"compost",800,11,NA,"loam",0.8
+"uuid:16d7798c-df9f-4908-b71f-fd6ed4e16f59-s2",4,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",5337.28687916976,"compost",200,22,NA,"loam",0.2
+"uuid:a8133859-c4c6-4b6a-9677-5477b448687e-s2",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",7907.09167284408,"compost",200,1.8,2,"loam",0.2
+"uuid:63686b59-8c67-48a4-b584-968c3429f8bd-s2",1,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",16604.8925129726,"compost;farmyard manure",2400,27,NA,"loam",2.4
+"uuid:a8133859-c4c6-4b6a-9677-5477b448687e-s2",3,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",7907.09167284408,"compost",200,1.8,2,"loam",0.2
+"uuid:9e81a41e-a7b5-482e-a827-930f11dcb887-s2",1,"Vihiga","Hamisi","Shikomoli","Kamoi",35.252,1.0782,"2018-08-20",790.709167284408,"none",250,NA,NA,"loam",0.25
+"uuid:e266d67f-f85e-4dbd-a89f-6cd74c51ca01-s1",1,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",3953.54583642204,"farmyard manure",160,13,NA,"clay",0.16
+"uuid:16816e1d-d687-416e-96fb-793774a1e68c-s2",1,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",14825.7968865827,"farmyard manure",300,2.2,NA,"clay",0.3
+"uuid:fabddfec-654c-453d-a509-b69d0619ba57-s1",2,"Vihiga","Hamisi","Shikomoli","Kamoi",35.252,1.0782,"2018-08-20",166.790214974055,"farmyard manure",300,NA,NA,"loam",0.3
+"uuid:e266d67f-f85e-4dbd-a89f-6cd74c51ca01-s2",1,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",2965.15937731653,"farmyard manure",160,13,NA,"clay",0.16
+"uuid:cda1763b-d0c5-47ac-9da0-05cc11d55001-s1",1,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",238.2717410635,"none",NA,5.5,NA,"sand",NA
+"uuid:93631faf-3953-4646-a233-32276124660a-s1",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",2668.64343958488,"compost",800,11,NA,"loam",0.8
+"uuid:cda1763b-d0c5-47ac-9da0-05cc11d55001-s2",1,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",0,"none",NA,5.5,NA,"sand",NA
+"uuid:dd976c51-2c69-416f-aae6-6c6d18030777-s1",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",667.160859896219,"compost",800,NA,NA,"loam",0.8
+"uuid:fabddfec-654c-453d-a509-b69d0619ba57-s2",2,"Vihiga","Hamisi","Shikomoli","Kamoi",35.252,1.0782,"2018-08-20",55.596738324685,"farmyard manure",300,NA,NA,"loam",0.3
+"uuid:16816e1d-d687-416e-96fb-793774a1e68c-s1",1,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",7412.89844329133,"farmyard manure",300,2.2,NA,"clay",0.3
+"uuid:dd976c51-2c69-416f-aae6-6c6d18030777-s2",2,"Vihiga","Hamisi","Gisambai","Kamoi",35.252,1.0782,"2018-08-20",667.160859896219,"compost",800,NA,NA,"loam",0.8
+"uuid:4e40d145-60c7-4762-8c51-36737fab94af-s1",2,"Vihiga","Vihiga","Central Maragoli","Kidundu",34.7064,0.0489,"2018-08-22",5337.28687916976,"farmyard manure",1600,22,NA,"sand",1.6
+"uuid:4e40d145-60c7-4762-8c51-36737fab94af-s2",2,"Vihiga","Vihiga","Central Maragoli","Kidundu",34.7064,0.0489,"2018-08-22",8895.47813194959,"farmyard manure",1600,22,NA,"sand",1.6
+"uuid:091493d3-9b7b-423c-9f7d-725a652a14ae-s1",1,"Vihiga","Vihiga","Central Maragoli","Kidundu",34.7064,0.0489,"2018-08-22",222.38695329874,"farmyard manure",50,4.5,5,"loam",0.05
+"uuid:091493d3-9b7b-423c-9f7d-725a652a14ae-s2",1,"Vihiga","Vihiga","Central Maragoli","Kidundu",34.7064,0.0489,"2018-08-22",111.19347664937,"farmyard manure",50,4.5,5,"loam",0.05
+"uuid:b722418b-43e3-448e-aea0-c2ce74bfb437-s2",2,"Vihiga","Vihiga","Central Maragoli","Kidundu",34.7064,0.0489,"2018-08-22",56931.0600444774,"compost",50,15,NA,"loam",0.05
+"uuid:b722418b-43e3-448e-aea0-c2ce74bfb437-s1",2,"Vihiga","Vihiga","Central Maragoli","Kidundu",34.7064,0.0489,"2018-08-22",28465.5300222387,"compost",50,15,NA,"loam",0.05
+"uuid:bc6d0720-61f2-4d7a-a72f-64b4079e35e7-s2",1,"Vihiga","Emuhaya","Elukongo","Lusamia",34.695,0.0404,"2018-08-23",555.96738324685,"farmyard manure",1600,2.2,NA,"loam",1.6
+"uuid:bc6d0720-61f2-4d7a-a72f-64b4079e35e7-s1",1,"Vihiga","Emuhaya","Elukongo","Lusamia",34.695,0.0404,"2018-08-23",1945.88584136397,"farmyard manure",1600,2.2,NA,"loam",1.6
+"uuid:7e5ed7cd-da70-4cc6-b363-02664c5fa881-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",1334.32171979244,"farmyard manure",NA,4.4,NA,"clay",NA
+"uuid:7e5ed7cd-da70-4cc6-b363-02664c5fa881-s2",1,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",355.819125277984,"farmyard manure",800,2.2,NA,"loam",0.8
+"uuid:0c88bc14-d289-40d8-9de1-08bca53a8262-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",2668.64343958488,"farmyard manure",150,15,NA,"loam",0.15
+"uuid:0c88bc14-d289-40d8-9de1-08bca53a8262-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",4447.7390659748,"farmyard manure",150,15,NA,"loam",0.15
+"uuid:7e5ed7cd-da70-4cc6-b363-02664c5fa881-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",1111.9347664937,"farmyard manure",NA,4.4,NA,"clay",NA
+"uuid:b60911f6-dff8-4345-8431-ddb174ed2109-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",1556.70867309118,"compost",400,30,NA,"loam",0.4
+"uuid:3a2d37dd-211a-423d-a5a1-f83c10bd73c1-s1",1,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",2372.12750185322,"farmyard manure",150,4.5,5,"loam",0.15
+"uuid:9614480e-d736-480b-9788-8c3afca0fee9-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",617.741536940944,"compost",2100,33,NA,"loam",2.1
+"uuid:81bc5f2d-d5b2-46be-9871-af872eeca3f0-s2",2,"Vihiga","Sabatia","Mambai","Mambai",34.7847,0.091,"2018-08-21",403.423067983328,"farmyard manure",600,3.6,NA,"loam",0.6
+"uuid:70b9c593-6c8c-48b8-b933-93eedf75a8f0-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",2891.03039288362,"compost",1600,11,NA,"loam",1.6
+"uuid:0c88bc14-d289-40d8-9de1-08bca53a8262-s2",4,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",4447.7390659748,"farmyard manure",150,15,NA,"loam",0.15
+"uuid:bdca7c4d-7006-4fb5-83c2-75b1669cdf9e-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",667.160859896219,"farmyard manure",600,4.5,5,"loam",0.6
+"uuid:64728683-7d7b-4c4c-8f00-0918daa98c5b-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",222.38695329874,"compost",800,30,NA,"loam",0.8
+"uuid:46c6fb14-adb2-41b8-b371-b8ce909d7cb8-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",14232.7650111193,"farmyard manure",NA,15,NA,"loam",NA
+"uuid:876a7905-a441-4292-93b7-318f62f0378d-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",43241.9069415115,"compost",200,5.5,NA,"loam",0.2
+"uuid:776c47c1-9162-4409-b251-bc5bbd943acb-s1",1,"Vihiga","Sabatia","Sabatia","Mambai",34.7847,0.091,"2018-08-21",28465.5300222387,"farmyard manure",800,1.8,2,"loam",0.8
+"uuid:64728683-7d7b-4c4c-8f00-0918daa98c5b-s2",4,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",2223.8695329874,"compost",400,30,NA,"loam",0.4
+"uuid:dfdf2eae-67f4-4970-9a27-b10cb57fb665-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",5337.28687916976,"farmyard manure",800,9,NA,"loam",0.8
+"uuid:bf70f632-d13a-4ca9-bf86-ab8205cbc4d4-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",2668.64343958488,"farmyard manure",240,0.9,1,"loam",0.24
+"uuid:b60911f6-dff8-4345-8431-ddb174ed2109-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",889.547813194959,"compost",400,30,NA,"loam",0.4
+"uuid:46c6fb14-adb2-41b8-b371-b8ce909d7cb8-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",790.709167284408,"farmyard manure",NA,15,NA,"loam",NA
+"uuid:bf70f632-d13a-4ca9-bf86-ab8205cbc4d4-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",1779.09562638992,"farmyard manure",240,0.9,1,"loam",0.24
+"uuid:0c88bc14-d289-40d8-9de1-08bca53a8262-s1",4,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",2668.64343958488,"farmyard manure",150,15,NA,"loam",0.15
+"uuid:9614480e-d736-480b-9788-8c3afca0fee9-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",617.741536940944,"compost",2100,33,NA,"loam",2.1
+"uuid:776c47c1-9162-4409-b251-bc5bbd943acb-s2",1,"Vihiga","Sabatia","Sabatia","Mambai",34.7847,0.091,"2018-08-21",21349.147516679,"farmyard manure",800,1.8,2,"loam",0.8
+"uuid:cda6d224-8e47-4301-8074-014fd20966ce-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",2223.8695329874,"compost",800,NA,NA,"loam",0.8
+"uuid:876a7905-a441-4292-93b7-318f62f0378d-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",34593.5255532092,"compost",200,5.5,NA,"loam",0.2
+"uuid:cda6d224-8e47-4301-8074-014fd20966ce-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",889.547813194959,"compost",800,NA,NA,"loam",0.8
+"uuid:b61f198b-a733-496f-8f86-add15881fa18-s2",1,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",395.354583642204,"farmyard manure",50,0.54,0.6,"loam",0.05
+"uuid:bf70f632-d13a-4ca9-bf86-ab8205cbc4d4-s1",1,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",8895.47813194959,"farmyard manure",160,0.9,1,"loam",0.16
+"uuid:876a7905-a441-4292-93b7-318f62f0378d-s2",7,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",4151.22312824314,"compost",400,16.6666666666667,NA,"clay",0.4
+"uuid:ca4b0a6c-d8ef-473f-804d-8509c0598686-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",2223.8695329874,"compost",200,55,NA,"loam",0.2
+"uuid:70b9c593-6c8c-48b8-b933-93eedf75a8f0-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",2223.8695329874,"compost",1600,11,NA,"loam",1.6
+"uuid:f7c84b6b-b6aa-46a6-9c52-b37daf16eab7-s1",1,"Vihiga","Sabatia","Sabatia","Mambai",34.7847,0.091,"2018-08-20",1976.77291821102,"farmyard manure",NA,NA,NA,"loam",NA
+"uuid:f7c84b6b-b6aa-46a6-9c52-b37daf16eab7-s1",4,"Vihiga","Sabatia","Sabatia","Mambai",34.7847,0.091,"2018-08-20",1235.48307388189,"farmyard manure",NA,NA,NA,"loam",NA
+"uuid:3a2d37dd-211a-423d-a5a1-f83c10bd73c1-s2",1,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",1186.06375092661,"farmyard manure",150,4.5,5,"loam",0.15
+"uuid:b61f198b-a733-496f-8f86-add15881fa18-s1",1,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",395.354583642204,"farmyard manure",50,0.54,0.6,"loam",0.05
+"uuid:bf70f632-d13a-4ca9-bf86-ab8205cbc4d4-s2",1,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",13343.2171979244,"farmyard manure",160,0.9,1,"loam",0.16
+"uuid:f7c84b6b-b6aa-46a6-9c52-b37daf16eab7-s2",3,"Vihiga","Sabatia","Sabatia","Mambai",34.7847,0.091,"2018-08-20",222.38695329874,"farmyard manure",NA,NA,NA,"loam",NA
+"uuid:64728683-7d7b-4c4c-8f00-0918daa98c5b-s1",4,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",4447.7390659748,"compost",400,30,NA,"loam",0.4
+"uuid:81bc5f2d-d5b2-46be-9871-af872eeca3f0-s1",2,"Vihiga","Sabatia","Mambai","Mambai",34.7847,0.091,"2018-08-21",806.846135966655,"farmyard manure",600,3.6,NA,"loam",0.6
+"uuid:876a7905-a441-4292-93b7-318f62f0378d-s1",7,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",4151.22312824314,"compost",400,16.6666666666667,NA,"clay",0.4
+"uuid:c81a0e9d-0488-4ebf-8ee1-607026e2ed1d-s1",3,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",222.38695329874,"farmyard manure",4000,30,NA,"loam",4
+"uuid:dfdf2eae-67f4-4970-9a27-b10cb57fb665-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",0,"farmyard manure",800,9,NA,"loam",0.8
+"uuid:c81a0e9d-0488-4ebf-8ee1-607026e2ed1d-s2",3,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",889.547813194959,"farmyard manure",4000,30,NA,"loam",4
+"uuid:64728683-7d7b-4c4c-8f00-0918daa98c5b-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",444.77390659748,"compost",800,30,NA,"loam",0.8
+"uuid:ca4b0a6c-d8ef-473f-804d-8509c0598686-s2",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",1111.9347664937,"compost",200,55,NA,"loam",0.2
+"uuid:f7c84b6b-b6aa-46a6-9c52-b37daf16eab7-s2",2,"Vihiga","Sabatia","Sabatia","Mambai",34.7847,0.091,"2018-08-20",1067.45737583395,"farmyard manure",4000,NA,NA,"loam",4
+"uuid:bdca7c4d-7006-4fb5-83c2-75b1669cdf9e-s1",2,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",1779.09562638992,"farmyard manure",600,4.5,5,"loam",0.6
+"uuid:f7c84b6b-b6aa-46a6-9c52-b37daf16eab7-s1",3,"Vihiga","Sabatia","Sabatia","Mambai",34.7847,0.091,"2018-08-20",222.38695329874,"farmyard manure",NA,NA,NA,"loam",NA
+"uuid:7e5ed7cd-da70-4cc6-b363-02664c5fa881-s1",1,"Vihiga","Sabatia","Wodanga","Mambai",34.7847,0.091,"2018-08-21",444.77390659748,"farmyard manure",800,2.2,NA,"loam",0.8
+"uuid:f7c84b6b-b6aa-46a6-9c52-b37daf16eab7-s2",1,"Vihiga","Sabatia","Sabatia","Mambai",34.7847,0.091,"2018-08-20",1581.41833456882,"farmyard manure",NA,NA,NA,"loam",NA
+"uuid:f7c84b6b-b6aa-46a6-9c52-b37daf16eab7-s2",4,"Vihiga","Sabatia","Sabatia","Mambai",34.7847,0.091,"2018-08-20",988.38645910551,"farmyard manure",NA,NA,NA,"loam",NA
+"uuid:f7c84b6b-b6aa-46a6-9c52-b37daf16eab7-s1",2,"Vihiga","Sabatia","Sabatia","Mambai",34.7847,0.091,"2018-08-20",1779.09562638992,"farmyard manure",4000,NA,NA,"loam",4
+"uuid:290c9274-8c47-4b0d-a482-ed40ef48b043-s1",2,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",1779.09562638992,"compost",1200,4.5,5,"loam",1.2
+"uuid:75d4dfbb-7f5d-4574-a0b0-90bfe329a498-s2",2,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",10674.5737583395,"compost",400,5.5,NA,"loam",0.4
+"uuid:0e37d70c-b87f-422b-a246-9e0cb3652409-s2",3,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",444.77390659748,"compost",2000,11,NA,"loam",2
+"uuid:75d4dfbb-7f5d-4574-a0b0-90bfe329a498-s1",3,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",1779.09562638992,"compost",600,5.5,NA,"loam",0.6
+"uuid:290c9274-8c47-4b0d-a482-ed40ef48b043-s2",2,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",1779.09562638992,"compost",1200,4.5,5,"loam",1.2
+"uuid:accc7b79-8745-4257-be52-c7c2a4c52ac3-s2",3,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",1111.9347664937,"compost",3200,5.5,NA,"loam",3.2
+"uuid:290c9274-8c47-4b0d-a482-ed40ef48b043-s2",1,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",1581.41833456882,"compost",1000,NA,NA,"loam",1
+"uuid:75d4dfbb-7f5d-4574-a0b0-90bfe329a498-s2",3,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",1779.09562638992,"compost",600,5.5,NA,"loam",0.6
+"uuid:290c9274-8c47-4b0d-a482-ed40ef48b043-s1",1,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",3162.83666913763,"compost",1000,NA,NA,"loam",1
+"uuid:75d4dfbb-7f5d-4574-a0b0-90bfe329a498-s1",2,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",7116.38250555967,"compost",400,5.5,NA,"loam",0.4
+"uuid:0e37d70c-b87f-422b-a246-9e0cb3652409-s1",1,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",1976.77291821102,"compost",400,2.2,NA,"loam",0.4
+"uuid:accc7b79-8745-4257-be52-c7c2a4c52ac3-s1",3,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",1111.9347664937,"compost",3200,5.5,NA,"loam",3.2
+"uuid:0e37d70c-b87f-422b-a246-9e0cb3652409-s1",3,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",1111.9347664937,"compost",2000,11,NA,"loam",2
+"uuid:0e37d70c-b87f-422b-a246-9e0cb3652409-s2",1,"Vihiga","Vihiga","South Maragoli","Masana",34.7089,-0.003,"2018-08-22",1976.77291821102,"compost",400,2.2,NA,"loam",0.4
+"uuid:8ac4fdc6-ca71-4e3e-a5b3-970b00554dcc-s1",2,"Vihiga","Emuhaya","Mbitondo","Mbitoto",34.695,0.0404,"2018-08-23",444.77390659748,"farmyard manure",800,6,NA,"loam",0.8
+"uuid:8ac4fdc6-ca71-4e3e-a5b3-970b00554dcc-s2",2,"Vihiga","Emuhaya","Mbitondo","Mbitoto",34.695,0.0404,"2018-08-23",500.370644922165,"farmyard manure",800,6,NA,"loam",0.8
+"uuid:280c7f12-ee93-429b-a6cc-e3b27faf7688-s2",2,"Vihiga","Emuhaya","Ebusamia","Msuchwi",34.695,0.0404,"2018-08-23",3113.41734618236,"farmyard manure",480,9,NA,"loam",0.48
+"uuid:835325ae-109b-4a27-8e84-d21240f296f6-s1",3,"Vihiga","Emuhaya","Ebusamia","Msuchwi",34.695,0.0404,"2018-08-23",2668.64343958488,"compost",200,2.2,NA,"loam",0.2
+"uuid:835325ae-109b-4a27-8e84-d21240f296f6-s2",3,"Vihiga","Emuhaya","Ebusamia","Msuchwi",34.695,0.0404,"2018-08-23",4002.96515937732,"compost",200,2.2,NA,"loam",0.2
+"uuid:280c7f12-ee93-429b-a6cc-e3b27faf7688-s1",2,"Vihiga","Emuhaya","Ebusamia","Msuchwi",34.695,0.0404,"2018-08-23",889.547813194959,"farmyard manure",480,9,NA,"loam",0.48
+"uuid:0e52f254-6943-4b96-bf23-1edcbcdebe98-s1",2,"Vihiga","Emuhaya","Ebusamia","Msuchwi",34.695,0.0404,"2018-08-23",444.77390659748,"farmyard manure",920,16.5,NA,"loam",0.92
+"uuid:0e52f254-6943-4b96-bf23-1edcbcdebe98-s2",2,"Vihiga","Emuhaya","Ebusamia","Msuchwi",34.695,0.0404,"2018-08-23",3335.8042994811,"farmyard manure",920,16.5,NA,"loam",0.92
+"uuid:ca1f1bc3-4eed-4fe1-bc56-4ef309c3b4d7-s1",1,"Vihiga","Emuhaya","Emuhaya","Msuchwi",34.695,0.0404,"2018-08-23",4744.25500370645,"farmyard manure",200,4.5,5,"loam",0.2
+"uuid:ca1f1bc3-4eed-4fe1-bc56-4ef309c3b4d7-s2",1,"Vihiga","Emuhaya","Emuhaya","Msuchwi",34.695,0.0404,"2018-08-23",4744.25500370645,"farmyard manure",200,4.5,5,"loam",0.2
+"uuid:2824d532-5760-4717-8a8a-0be977dfdc0d-s1",2,"Vihiga","Emuhaya","Musazu","Musuzu",34.695,0.0404,"2018-08-23",4447.7390659748,"compost",400,11,NA,"loam",0.4
+"uuid:2824d532-5760-4717-8a8a-0be977dfdc0d-s2",2,"Vihiga","Emuhaya","Musazu","Musuzu",34.695,0.0404,"2018-08-23",3558.19125277984,"compost",400,11,NA,"loam",0.4
+"uuid:fd2e6229-93c9-4e69-ac38-5c5cad3e6b98-s1",2,"Vihiga","Hamisi","Gisambai","Shikomoli",34.784,0.0518,"2018-08-20",2767.48208549543,"compost",NA,5.98,NA,"loam",NA
+"uuid:fd2e6229-93c9-4e69-ac38-5c5cad3e6b98-s2",2,"Vihiga","Hamisi","Gisambai","Shikomoli",34.784,0.0518,"2018-08-20",1383.74104274771,"compost",NA,5.98,NA,"loam",NA
+"uuid:3ddc33da-dbd1-46db-b866-969f7c262e6d-s1",1,"Vihiga","Hamisi","Gamoi","Shikomoli",34.784,0.0518,"2018-08-20",444.77390659748,"compost",NA,NA,NA,"loam",NA
+"uuid:3ddc33da-dbd1-46db-b866-969f7c262e6d-s2",1,"Vihiga","Hamisi","Gamoi","Shikomoli",34.784,0.0518,"2018-08-20",444.77390659748,"compost",NA,NA,NA,"loam",NA
+"uuid:2e3dc725-2406-4560-bcb6-660a181d31c3-s1",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",277.983691623425,"compost",1000,11,NA,"sand",1
+"uuid:2e3dc725-2406-4560-bcb6-660a181d31c3-s2",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",1667.90214974055,"compost",1000,11,NA,"sand",1
+"uuid:a64e4de3-3fea-41b0-8321-f9f668f267d3-s1",2,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",772.176890492627,"farmyard manure",2000,33,NA,"sand",2
+"uuid:a64e4de3-3fea-41b0-8321-f9f668f267d3-s1",3,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",1737.39804675716,"farmyard manure",2000,33,NA,"loam",2
+"uuid:afc867d1-cd08-490b-b940-adfaf5f8adc1-s1",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",564.792269527711,"compost",1200,25,NA,"sand",1.2
+"uuid:afc867d1-cd08-490b-b940-adfaf5f8adc1-s2",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",1129.58453905542,"compost",1200,25,NA,"sand",1.2
+"uuid:3c75a3fb-e2f0-4e0d-b510-f503d54f0f0c-s2",2,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",3558.19125277984,"farmyard manure",1200,11,NA,"sand",1.2
+"uuid:a6879815-d95f-4618-b4d0-82f05a0b86c0-s2",3,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",1235.48307388189,"compost",1500,NA,NA,"loam",1.5
+"uuid:a6879815-d95f-4618-b4d0-82f05a0b86c0-s1",3,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",2470.96614776378,"compost",1500,NA,NA,"loam",1.5
+"uuid:be017408-6e36-4ba4-881a-653fbb94e3df-s2",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",213.49147516679,"farmyard manure",800,11,NA,"loam",0.8
+"uuid:3c75a3fb-e2f0-4e0d-b510-f503d54f0f0c-s1",2,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",1779.09562638992,"farmyard manure",1200,11,NA,"sand",1.2
+"uuid:aaef0b88-0d2d-4dd2-8f64-5c0c941d2b90-s2",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",26686.4343958488,"farmyard manure",600,4.4,NA,"loam",0.6
+"uuid:aaef0b88-0d2d-4dd2-8f64-5c0c941d2b90-s2",2,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",593.031875463306,"farmyard manure",1400,6.6,NA,"loam",1.4
+"uuid:aaef0b88-0d2d-4dd2-8f64-5c0c941d2b90-s1",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",17790.9562638992,"farmyard manure",600,4.4,NA,"loam",0.6
+"uuid:aaef0b88-0d2d-4dd2-8f64-5c0c941d2b90-s1",2,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",197.677291821102,"farmyard manure",1400,6.6,NA,"loam",1.4
+"uuid:2781969c-2e9d-4257-81c3-b2f4fef1b81b-s1",2,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",2668.64343958488,"farmyard manure",1200,4.5,5,"loam",1.2
+"uuid:3abc1ec9-842e-4e9c-8bbd-35d25112c5d4-s2",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",1111.9347664937,"farmyard manure",600,5.5,NA,"loam",0.6
+"uuid:3abc1ec9-842e-4e9c-8bbd-35d25112c5d4-s1",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",555.96738324685,"farmyard manure",600,5.5,NA,"loam",0.6
+"uuid:a64e4de3-3fea-41b0-8321-f9f668f267d3-s2",2,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",1235.4830247882,"farmyard manure",2000,33,NA,"sand",2
+"uuid:a64e4de3-3fea-41b0-8321-f9f668f267d3-s2",3,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",2779.83687481145,"farmyard manure",2000,33,NA,"loam",2
+"uuid:576cb3cf-bcbb-487d-8e60-96d7379310de-s2",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",2372.12750185322,"farmyard manure",2000,11,NA,"loam",2
+"uuid:cb4b9495-cfc5-4942-94c2-8c41ff150fbe-s1",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",222.38695329874,"compost",1200,13.2,NA,"loam",1.2
+"uuid:cb4b9495-cfc5-4942-94c2-8c41ff150fbe-s2",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",222.38695329874,"compost",1200,13.2,NA,"loam",1.2
+"uuid:2781969c-2e9d-4257-81c3-b2f4fef1b81b-s2",2,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",1334.32171979244,"farmyard manure",1200,4.5,5,"loam",1.2
+"uuid:be017408-6e36-4ba4-881a-653fbb94e3df-s1",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",213.49147516679,"farmyard manure",800,11,NA,"loam",0.8
+"uuid:576cb3cf-bcbb-487d-8e60-96d7379310de-s1",1,"Vihiga","Launda","Ebubayi","Wamasiolo",34.695,0.0404,"2018-08-24",3162.83666913763,"farmyard manure",2000,11,NA,"loam",2
+"uuid:c9b1b4aa-b8d8-4427-936d-8654e0d64a38-s1",4,"Vihiga","Launda","Kima","Wekhomo",34.632,0.0311,"2018-08-24",345.935260686929,"farmyard manure",240,22,NA,"loam",0.24
+"uuid:c9b1b4aa-b8d8-4427-936d-8654e0d64a38-s2",4,"Vihiga","Launda","Kima","Wekhomo",34.632,0.0311,"2018-08-24",395.354583642204,"farmyard manure",240,22,NA,"loam",0.24
+"uuid:7f99fcf4-34f9-4569-9518-1a8f9f39fd82-s1",1,"Vihiga","Sabatia","Wodanga","Wodanga",34.7884,0.1103,"2018-08-21",889.547813194959,"farmyard manure",100,1.8,2,"loam",0.1
+"uuid:7f99fcf4-34f9-4569-9518-1a8f9f39fd82-s2",1,"Vihiga","Sabatia","Wodanga","Wodanga",34.7884,0.1103,"2018-08-21",593.031875463306,"farmyard manure",100,1.8,2,"loam",0.1
